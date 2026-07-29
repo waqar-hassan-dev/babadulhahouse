@@ -16,9 +16,9 @@ export const metadata: Metadata = {
   icons: {
     icon: "/favicon.png",
   },
-  title: "BMS - Welcome to Bat Makers Sports",
+  title: "Baba Dulha House",
   description:
-    "We Cricket Bat Maker are working in the cricket bat manufacturing field since 1996.",
+    "Baba Dulha House in Sialkot is a popular men's fashion boutique and custom tailoring shop.",
 };
 
 export default function RootLayout({
