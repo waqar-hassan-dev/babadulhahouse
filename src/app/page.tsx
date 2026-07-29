@@ -2,8 +2,8 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center md:bg-[linear-gradient(to_bottom,rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('/bg-img.webp')] font-sans">
-      <main className="flex min-h-screen w-full max-w-4/5 md:max-w-2/3 flex-col items-center justify-start py-8 md:px-16 bg-white">
+    <div className="flex min-h-screen items-center justify-center bg-[#EEAF07] md:bg-[linear-gradient(to_bottom,rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('/bg-img.webp')] font-sans">
+      <main className="flex min-h-screen w-full max-w-4/5 md:max-w-2/3 flex-col items-center justify-start py-8 px-8 md:px-16 bg-white">
         <Image
           src="/logo-new.jpeg"
           alt="bat maker sports"
